@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Nguyen Le Bao Dang — Portfolio</title>
+<desc id="desc">An animated midnight-blue portfolio banner with a dimensional glowing planet, sparkling stars, and the full name Nguyen Le Bao Dang.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#07152F"/><stop offset=".52" stop-color="#102B55"/><stop offset="1" stop-color="#251A51"/>
+  </linearGradient>
+  <radialGradient id="nebula" cx=".76" cy=".45" r=".6">
+    <stop stop-color="#7038A8" stop-opacity=".48"/><stop offset=".55" stop-color="#286DB7" stop-opacity=".2"/><stop offset="1" stop-color="#102B55" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2=".2">
+    <stop stop-color="#FFFFFF"/><stop offset=".52" stop-color="#BFEAFF"/><stop offset="1" stop-color="#F5C9FF"/>
+  </linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#75E6FF"/><stop offset=".48" stop-color="#B38BFF"/><stop offset="1" stop-color="#FF8ACB"/>
+  </linearGradient>
+  <radialGradient id="planet" cx=".31" cy=".24" r=".82">
+    <stop stop-color="#C7F6FF"/><stop offset=".25" stop-color="#65B9ED"/><stop offset=".62" stop-color="#6864C5"/><stop offset="1" stop-color="#211D62"/>
+  </radialGradient>
+  <radialGradient id="planetGlow">
+    <stop stop-color="#8B6BFF" stop-opacity=".36"/><stop offset="1" stop-color="#8B6BFF" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#A9C8FF" stroke-opacity=".08" stroke-width="1"/>
+  </pattern>
+  <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+    <feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="22"/>
+  </filter>
+  <clipPath id="planetClip"><circle cx="1015" cy="178" r="82"/></clipPath>
+  <style>
+    .twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 2.8s ease-in-out infinite; }
+    .twinkle2 { transform-box: fill-box; transform-origin: center; animation: twinkle 3.5s ease-in-out -1.3s infinite; }
+    .twinkle3 { transform-box: fill-box; transform-origin: center; animation: twinkle 2.2s ease-in-out -.7s infinite; }
+    .float { transform-box: fill-box; transform-origin: center; animation: float 6s ease-in-out infinite; }
+    .orbit { transform-box: fill-box; transform-origin: center; animation: orbit 18s linear infinite; }
+    @keyframes twinkle { 0%,100% { opacity:.32; transform:scale(.72) rotate(0deg); } 50% { opacity:1; transform:scale(1.22) rotate(12deg); } }
+    @keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
+    @keyframes orbit { from { transform:rotate(-12deg); } to { transform:rotate(348deg); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+  </style>
+  <path id="spark" d="M10 0C11.5 6.7 13.3 8.5 20 10C13.3 11.5 11.5 13.3 10 20C8.5 13.3 6.7 11.5 0 10C6.7 8.5 8.5 6.7 10 0Z"/>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="26" fill="url(#nebula)"/>
+<path d="M0 284C220 210 355 328 568 272S907 221 1200 292V360H0Z" fill="#162D62" opacity=".34"/>
+<path d="M0 310C238 241 398 351 646 292S983 246 1200 310" fill="none" stroke="#8BCBFF" stroke-opacity=".11" stroke-width="1.5"/>
+<rect x="18" y="18" width="1164" height="324" rx="20" fill="url(#grid)" opacity=".48"/>
+<circle cx="1015" cy="178" r="132" fill="url(#planetGlow)" filter="url(#softGlow)"/>
+<g class="float">
+  <ellipse cx="1015" cy="180" rx="128" ry="43" fill="none" stroke="url(#ring)" stroke-opacity=".55" stroke-width="2" transform="rotate(-18 1015 180)"/>
+  <circle cx="1015" cy="178" r="82" fill="url(#planet)" stroke="#D9F7FF" stroke-opacity=".78" stroke-width="1.5"/>
+  <g clip-path="url(#planetClip)" opacity=".34">
+    <path d="M924 156C952 140 973 147 1000 138S1059 135 1098 115" fill="none" stroke="#D6F6FF" stroke-width="14"/>
+    <path d="M924 202C954 184 980 201 1007 187S1066 181 1097 165" fill="none" stroke="#E5B8FF" stroke-width="11"/>
+    <path d="M943 238C971 221 996 233 1022 219S1060 215 1085 206" fill="none" stroke="#8BE8FF" stroke-width="8"/>
+  </g>
+  <ellipse class="orbit" cx="1015" cy="180" rx="128" ry="43" fill="none" stroke="url(#ring)" stroke-opacity=".9" stroke-width="3" transform="rotate(-18 1015 180)"/>
+  <circle cx="1105" cy="143" r="5" fill="#FFF2C8" filter="url(#glow)"/>
+</g>
+<g fill="#F6FBFF">
+  <circle class="twinkle" cx="83" cy="48" r="2.5"/><circle class="twinkle2" cx="280" cy="51" r="2"/>
+  <circle class="twinkle3" cx="468" cy="42" r="2.5"/><circle class="twinkle" cx="714" cy="56" r="2"/>
+  <circle class="twinkle2" cx="850" cy="74" r="2.5"/><circle class="twinkle3" cx="1143" cy="70" r="2"/>
+  <circle class="twinkle2" cx="1129" cy="281" r="2.5"/><circle class="twinkle" cx="914" cy="306" r="2"/>
+  <circle class="twinkle3" cx="742" cy="286" r="2"/><circle class="twinkle2" cx="520" cy="324" r="2.5"/>
+  <circle class="twinkle" cx="332" cy="291" r="2"/><circle class="twinkle3" cx="108" cy="258" r="2.5"/>
+</g>
+<g fill="#9CEBFF" filter="url(#glow)">
+  <use href="#spark" class="twinkle" x="180" y="97"/><use href="#spark" class="twinkle3" x="628" y="64" transform="scale(.72  .72)"/>
+</g>
+<g fill="#F8B9E5" filter="url(#glow)">
+  <use href="#spark" class="twinkle2" x="789" y="230" transform="scale(.78 .78)"/>
+  <use href="#spark" class="twinkle" x="1140" y="192" transform="scale(.6 .6)"/>
+</g>
+<text x="76" y="86" fill="#B9D9F5" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">INFORMATION SYSTEMS · UIT — VNU-HCM</text>
+<text x="70" y="166" fill="url(#name)" font-family="Georgia,'Times New Roman',serif" font-size="58" font-weight="700" letter-spacing="1">NGUYEN LE BAO DANG</text>
+<text x="76" y="213" fill="#F4F7FF" font-family="Arial,sans-serif" font-size="19" letter-spacing=".4">Business analysis · UI/UX design · Thoughtful product delivery</text>
+<text x="76" y="260" fill="#C4D9F0" font-family="Arial,sans-serif" font-size="15" letter-spacing=".7">Making complex systems clearer, more useful, and more human-centered.</text>
+<path d="M76 296H665" stroke="url(#ring)" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+<text x="76" y="322" fill="#D2E6FC" font-family="Arial,sans-serif" font-size="11" letter-spacing="2.2">CURIOUS BY NATURE · BUILT WITH CARE</text>
+</svg>
