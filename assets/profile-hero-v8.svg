@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Nguyen Le Bao Dang — Portfolio</title>
+<desc id="desc">A midnight-blue galaxy portfolio banner with a soft rainbow nebula, moving stars of different sizes, a dimensional planet, and the full name Nguyen Le Bao Dang.</desc>
+<defs>
+  <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#071C39"/><stop offset=".52" stop-color="#091A3D"/><stop offset="1" stop-color="#17183E"/>
+  </linearGradient>
+  <linearGradient id="nebulaBand" x1="0" y1="0" x2="1" y2=".25">
+    <stop stop-color="#29D5D0" stop-opacity="0"/><stop offset=".16" stop-color="#56DFAE" stop-opacity=".22"/><stop offset=".34" stop-color="#FFE16B" stop-opacity=".18"/><stop offset=".53" stop-color="#FF946D" stop-opacity=".19"/><stop offset=".72" stop-color="#E65DB5" stop-opacity=".2"/><stop offset=".9" stop-color="#9C72FF" stop-opacity=".22"/><stop offset="1" stop-color="#4C7CFF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="rainbowText" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#7BE7E4"/><stop offset=".25" stop-color="#B5E7C4"/><stop offset=".48" stop-color="#FFE899"/><stop offset=".7" stop-color="#FFC0A0"/><stop offset=".88" stop-color="#F0A6D8"/><stop offset="1" stop-color="#BCA8FF"/>
+  </linearGradient>
+  <linearGradient id="planet" x1=".15" y1=".05" x2=".88" y2=".95">
+    <stop stop-color="#FFF4D8"/><stop offset=".17" stop-color="#AEE6EE"/><stop offset=".4" stop-color="#5E9FC4"/><stop offset=".69" stop-color="#4C639F"/><stop offset="1" stop-color="#17204E"/>
+  </linearGradient>
+  <linearGradient id="planetShade" x1="0" y1="0" x2="1" y2=".1">
+    <stop offset=".35" stop-color="#07142F" stop-opacity="0"/><stop offset="1" stop-color="#07102D" stop-opacity=".75"/>
+  </linearGradient>
+  <radialGradient id="hazeCyan" cx=".1" cy=".3" r=".65">
+    <stop stop-color="#27D5D0" stop-opacity=".2"/><stop offset="1" stop-color="#27D5D0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="hazeGold" cx=".52" cy=".02" r=".56">
+    <stop stop-color="#FFE66D" stop-opacity=".14"/><stop offset="1" stop-color="#FFE66D" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="hazePink" cx=".82" cy=".14" r=".62">
+    <stop stop-color="#F15BB5" stop-opacity=".18"/><stop offset="1" stop-color="#F15BB5" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="hazeViolet" cx=".92" cy=".82" r=".56">
+    <stop stop-color="#8D67FF" stop-opacity=".18"/><stop offset="1" stop-color="#8D67FF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="planetAura">
+    <stop stop-color="#8998ED" stop-opacity=".28"/><stop offset="1" stop-color="#8998ED" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="25"/></filter>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="b"/><feOffset dy="10" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="sparkGlow" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="globe"><circle cx="1018" cy="180" r="82"/></clipPath>
+  <path id="spark" d="M8 0C9 5 11 7 16 8C11 9 9 11 8 16C7 11 5 9 0 8C5 7 7 5 8 0Z"/>
+  <style>
+    .twA { transform-box:fill-box; transform-origin:center; animation:twinkle 3.1s ease-in-out infinite, driftA 8s ease-in-out infinite; }
+    .twB { transform-box:fill-box; transform-origin:center; animation:twinkle 4s ease-in-out -1.8s infinite, driftB 10s ease-in-out infinite; }
+    .twC { transform-box:fill-box; transform-origin:center; animation:twinkle 2.6s ease-in-out -.9s infinite, driftA 11s ease-in-out -3s infinite; }
+    .globeFloat { animation:float 8s ease-in-out infinite; }
+    .nebulaDrift { animation:nebula 26s ease-in-out infinite alternate; }
+    @keyframes twinkle { 0%,100% { opacity:.32; } 50% { opacity:1; } }
+    @keyframes driftA { 0%,100% { transform:translate(0,0); } 50% { transform:translate(5px,-4px); } }
+    @keyframes driftB { 0%,100% { transform:translate(0,0); } 50% { transform:translate(-4px,5px); } }
+    @keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-3px); } }
+    @keyframes nebula { from { opacity:.72; } to { opacity:1; } }
+    @media (prefers-reduced-motion:reduce) { * { animation:none !important; } }
+  </style>
+</defs>
+<rect width="1200" height="360" fill="url(#space)"/>
+<rect width="1200" height="360" fill="url(#hazeCyan)"/>
+<rect width="1200" height="360" fill="url(#hazeGold)"/>
+<rect width="1200" height="360" fill="url(#hazePink)"/>
+<rect width="1200" height="360" fill="url(#hazeViolet)"/>
+<g class="nebulaDrift" filter="url(#blur)">
+  <path d="M-80 64C160 16 280 75 470 42S820 25 1280 74" fill="none" stroke="url(#nebulaBand)" stroke-width="50"/>
+  <path d="M-80 287C130 245 296 313 510 280S890 251 1280 301" fill="none" stroke="url(#nebulaBand)" stroke-width="46"/>
+</g>
+<path d="M0 318C238 284 409 342 648 313S1003 283 1200 318" fill="none" stroke="#A8C9EA" stroke-opacity=".1" stroke-width="1"/>
+<circle cx="1018" cy="180" r="137" fill="url(#planetAura)" filter="url(#blur)"/>
+<g fill="#EAF4FF">
+  <circle class="twA" cx="58" cy="49" r="1.4"/><circle class="twB" cx="196" cy="40" r="2.5"/>
+  <circle class="twC" cx="474" cy="45" r="1.8"/><circle class="twA" cx="647" cy="71" r="3"/>
+  <circle class="twB" cx="826" cy="42" r="1.5"/><circle class="twC" cx="907" cy="87" r="2.3"/>
+  <circle class="twA" cx="1152" cy="56" r="1.8"/><circle class="twB" cx="1148" cy="284" r="2.8"/>
+  <circle class="twC" cx="890" cy="307" r="1.5"/><circle class="twA" cx="692" cy="324" r="2"/>
+  <circle class="twB" cx="420" cy="310" r="1.5"/><circle class="twC" cx="85" cy="277" r="2.2"/>
+</g>
+<g fill="#8BE8F2" filter="url(#sparkGlow)"><use href="#spark" class="twC" x="331" y="91"/></g>
+<g fill="#FFD58A" filter="url(#sparkGlow)"><use href="#spark" class="twB" x="780" y="274"/></g>
+<g fill="#D3AEFF" filter="url(#sparkGlow)"><use href="#spark" class="twA" x="1121" y="119"/></g>
+<g class="globeFloat" filter="url(#shadow)">
+  <circle cx="1018" cy="180" r="82" fill="url(#planet)" stroke="#718FB7" stroke-opacity=".4" stroke-width="1"/>
+  <g clip-path="url(#globe)">
+    <path d="M960 127c15-10 30-5 38 4l-5 12-12 5-3 13-14 7-8-10-10-3 3-15 11-13Zm56 36 14-8 14 5 13 14-7 11-13 1-7 13-13-4-6-14-12-5 2-10 15-3Zm-67 44 11-8 13 7 4 13-11 12-14-3-9-11Zm81 25 12-10 13 4 5 12-10 13-16-2-8-8Z" fill="#BAE3D0" opacity=".28"/>
+    <path d="M930 153c28-14 49-8 72-14s54-8 97-24" fill="none" stroke="#E1F8FF" stroke-opacity=".2" stroke-width="11"/>
+    <path d="M930 207c27-12 48-8 74-14s53-7 95-22" fill="none" stroke="#D4D8FF" stroke-opacity=".17" stroke-width="13"/>
+    <ellipse cx="1018" cy="180" rx="82" ry="82" fill="url(#planetShade)"/>
+    <ellipse cx="994" cy="145" rx="27" ry="11" fill="#FFFFFF" opacity=".18" transform="rotate(-24 994 145)"/>
+  </g>
+</g>
+<text x="76" y="78" fill="#C1D7ED" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">INFORMATION SYSTEMS · UIT — VNU-HCM</text>
+<text x="72" y="164" fill="url(#rainbowText)" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="700" letter-spacing="1.1">NGUYEN LE BAO DANG</text>
+<text x="76" y="211" fill="#F5F7FC" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing=".2">Business analysis · UI/UX design · Thoughtful product delivery</text>
+<text x="76" y="255" fill="#D0DDEF" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing=".25">Making complex systems clearer, more useful, and more human-centered.</text>
+<path d="M76 291H266" stroke="url(#rainbowText)" stroke-width="3" stroke-linecap="round" opacity=".92"/>
+<text x="76" y="319" fill="#C1D7ED" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.8">CURIOUS BY NATURE · BUILT WITH CARE</text>
+</svg>
