@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-hero-v8.svg?v=8" alt="Bao Dang Nguyen — Business analysis, data and thoughtful product delivery" width="100%" />
+  <img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-hero-v9.svg?v=9" alt="Bao Dang Nguyen — Business analysis, data and thoughtful product delivery" width="100%" />
 </div>
 
 <div align="center">
@@ -25,7 +25,7 @@ I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 
     <td width="50%" valign="top">
       <a href="https://github.com/baodangerous/co-em"><img src="https://raw.githubusercontent.com/baodangerous/co-em/main/public/readme-hero.svg" alt="Cò Em project visual" width="100%" /></a><br/>
       <strong><a href="https://github.com/baodangerous/co-em">Cò Em · Vietnamese heritage, made interactive</a></strong><br/>
-      An interactive cultural fashion experience exploring traditional Vietnamese garments, the communities behind them, and the stories carried through craft. It brings heritage research into an accessible digital space for discovery and connection.
+      An interactive cultural-fashion experience led by Cò Em, a 3D stork guide. Explore 72 traditional garments across 23 cultural communities, learn from source-linked histories and materials, browse a 34-province heritage map, and remix outfits with culturally informed styling rules. Try-on, festivals, quizzes, and community features turn research into a playful way to discover and honor Vietnam’s living heritage.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/baodangerous/LPR-Ecommerce-Sharding"><img src="https://raw.githubusercontent.com/baodangerous/LPR-Ecommerce-Sharding/main/assets/architecture.svg" alt="Architecture diagram for the LPR proactive re-sharding project" width="100%" /></a><br/>
@@ -35,7 +35,7 @@ I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://flameatlas.percytony.com/"><img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-nasa-flame-atlas.svg?v=1" alt="Flame Atlas NASA PSI combustion science and 3D microgravity chamber visualization" width="100%" /></a><br/>
+      <a href="https://flameatlas.percytony.com/"><img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-nasa-flame-atlas-v2.svg?v=2" alt="Flame Atlas NASA PSI research dashboard with 3D microgravity chamber and mission controls" width="100%" /></a><br/>
       <strong><a href="https://flameatlas.percytony.com/">Flame Atlas · Microgravity combustion evidence explorer</a></strong><br/>
       Explore NASA PSI combustion investigations through a 3D microgravity flame chamber, fuel comparisons, mission atmospheres, and evidence maps. Linked sources make it clear what has been tested—and where important data gaps remain.<br/><br/>
       <strong>React · TypeScript · Vite · FastAPI · NASA PSI</strong><br/>
