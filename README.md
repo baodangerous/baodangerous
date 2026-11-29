@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-hero.svg" alt="Bao Dang Nguyen — Business analysis, data and thoughtful product delivery" width="100%" />
+  <img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-hero-v2.svg?v=2" alt="Bao Dang Nguyen — Business analysis, data and thoughtful product delivery" width="100%" />
 </div>
 
 <div align="center">
