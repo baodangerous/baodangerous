@@ -43,7 +43,7 @@ I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/baodangerous/momo-contest"><img src="https://raw.githubusercontent.com/baodangerous/momo-contest/main/docs/hero-banner.svg" alt="Tin Ting — AI order and payment sync" width="100%" /></a><br/>
-      <strong><a href="https://github.com/baodangerous/momo-contest">Tin Ting · AI order & payment sync</a></strong><br/>
+      <strong><a href="https://github.com/baodangerous/momo-contest">Tin Ting - AI order & payment sync</a></strong><br/>
       An AI-assisted workflow turns Facebook comments, photos, and voice notes into organized orders. It creates VietQR payment requests and matches incoming transfers, while masking customer details in the browser.<br/><br/>
       <strong>Next.js - TypeScript - Supabase - Groq</strong><br/>
       <a href="https://tin-ting.vercel.app">TRY THE DEMO ↗</a> - <a href="https://github.com/baodangerous/momo-contest">SOURCE CODE</a>
