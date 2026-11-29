@@ -35,15 +35,18 @@ I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/baodangerous/ba-fintech-churn-analysis"><img src="https://raw.githubusercontent.com/baodangerous/ba-fintech-churn-analysis/main/05-insights/churn_by_age.png" alt="Churn analysis chart by customer age" width="100%" /></a><br/>
-      <strong><a href="https://github.com/baodangerous/ba-fintech-churn-analysis">Fintech · Customer churn analysis</a></strong><br/>
-      A business-focused analytics project using Python, SQL and Looker Studio to explore customer churn patterns and communicate actionable insights.
+      <div align="center"><br/><br/><strong>NASA SPACE APPS CHALLENGE · FLAME ATLAS</strong><br/><br/></div>
+      <strong><a href="https://github.com/w4ngg/nasa-app-challenge">Flame Atlas · Microgravity combustion research explorer</a></strong><br/>
+      Explore NASA Physical Sciences Informatics combustion investigations by fuel, oxygen conditions, test environment and hardware, with each extracted condition linked back to its source data.<br/><br/>
+      <strong>React · TypeScript · Vite · FastAPI · NASA PSI</strong><br/>
+      <a href="https://github.com/w4ngg/nasa-app-challenge">EXPLORE THE PROJECT ↗</a>
     </td>
     <td width="50%" valign="top">
-      <div align="center"><br/><br/><strong>FINTECH · SPENDING & FRAUD</strong><br/><br/></div>
-      <strong><a href="https://github.com/baodangerous/Fintech-Spending-Dashboard">Interactive spending dashboard</a></strong><br/>
-      A Streamlit dashboard built with Python, Pandas and Plotly to explore transaction behaviour and fraud patterns.<br/><br/>
-      <a href="https://baodangerous-fintech-spending-dashboard-app.streamlit.app">OPEN LIVE DASHBOARD ↗</a> · <a href="https://github.com/baodangerous/Fintech-Spending-Dashboard">SOURCE</a>
+      <div align="center"><br/><br/><strong>💜 TIN TING · AI ORDER & PAYMENT SYNC</strong><br/><br/></div>
+      <strong><a href="https://github.com/baodangerous/momo-contest">Tin Ting · From comments to matched payments</a></strong><br/>
+      An AI assistant for online sellers that turns customer comments into orders, creates VietQR payment requests and matches incoming payments.<br/><br/>
+      <strong>Next.js · TypeScript · Supabase · Groq</strong><br/>
+      <a href="https://tin-ting.vercel.app">TRY THE DEMO ↗</a> · <a href="https://github.com/baodangerous/momo-contest">SOURCE</a>
     </td>
   </tr>
 </table>
