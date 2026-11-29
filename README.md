@@ -35,7 +35,7 @@ I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://flameatlas.percytony.com/"><img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-nasa-flame-atlas-v3.svg?v=3" alt="Flame Atlas NASA PSI research dashboard with 3D microgravity chamber and mission controls" width="100%" /></a><br/>
+      <a href="https://flameatlas.percytony.com/"><img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-nasa-flame-atlas-v3.svg?v=4" alt="Flame Atlas NASA PSI research dashboard with 3D microgravity chamber and mission controls" width="100%" /></a><br/>
       <strong><a href="https://flameatlas.percytony.com/">Flame Atlas · Microgravity combustion evidence explorer</a></strong><br/>
       Explore NASA PSI combustion investigations through a 3D microgravity flame chamber, fuel comparisons, mission atmospheres, and evidence maps. Linked sources make it clear what has been tested—and where important data gaps remain.<br/><br/>
       <strong>React · TypeScript · Vite · FastAPI · NASA PSI</strong><br/>
