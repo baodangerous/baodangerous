@@ -1,0 +1,62 @@
+<div align="center">
+  <img src="assets/profile-hero.svg" alt="Bao Dang Nguyen — Business analysis, data and thoughtful product delivery" width="100%" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/baodangerous?tab=repositories">PROJECTS</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nguyenlebaodang/">LINKEDIN</a> &nbsp;·&nbsp;
+  <a href="https://github.com/baodangerous">GITHUB</a>
+</div>
+
+<br/>
+
+## Hello, I'm Bao Dang
+
+I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 2027), interested in turning complex business needs and data into clear, useful solutions. I work across business analysis, process modelling, analytics and product delivery.
+
+**Currently exploring:** business analysis · data analytics · product operations  
+**Tools:** SQL · Python · PySpark · BPMN · UML · ERD · Odoo · Excel  
+**Certificates:** Google Data Analytics (2026) · Google Project Management (2025)
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/baodangerous/co-em"><img src="https://raw.githubusercontent.com/baodangerous/co-em/main/public/readme-hero.svg" alt="Cò Em project visual" width="100%" /></a><br/>
+      <strong><a href="https://github.com/baodangerous/co-em">Cò Em · Vietnamese heritage, made interactive</a></strong><br/>
+      An interactive cultural fashion concept connecting traditional garments and ethnic communities through a digital experience.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/baodangerous/LPR-Ecommerce-Sharding"><img src="https://raw.githubusercontent.com/baodangerous/LPR-Ecommerce-Sharding/main/assets/architecture.svg" alt="Architecture diagram for the LPR proactive re-sharding project" width="100%" /></a><br/>
+      <strong><a href="https://github.com/baodangerous/LPR-Ecommerce-Sharding">LPR · Proactive e-commerce re-sharding</a></strong><br/>
+      A data-driven approach to anticipate shard growth and reduce migration overhead. On 128,975 transactions, the project reports 56% fewer migrations and 21.7% higher throughput than its reactive baseline.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/baodangerous/ba-fintech-churn-analysis"><img src="https://raw.githubusercontent.com/baodangerous/ba-fintech-churn-analysis/main/05-insights/churn_by_age.png" alt="Churn analysis chart by customer age" width="100%" /></a><br/>
+      <strong><a href="https://github.com/baodangerous/ba-fintech-churn-analysis">Fintech · Customer churn analysis</a></strong><br/>
+      A business-focused analytics project using Python, SQL and Looker Studio to explore customer churn patterns and communicate actionable insights.
+    </td>
+    <td width="50%" valign="top">
+      <div align="center"><br/><br/><strong>FINTECH · SPENDING & FRAUD</strong><br/><br/></div>
+      <strong><a href="https://github.com/baodangerous/Fintech-Spending-Dashboard">Interactive spending dashboard</a></strong><br/>
+      A Streamlit dashboard built with Python, Pandas and Plotly to explore transaction behaviour and fraud patterns.<br/><br/>
+      <a href="https://baodangerous-fintech-spending-dashboard-app.streamlit.app">OPEN LIVE DASHBOARD ↗</a> · <a href="https://github.com/baodangerous/Fintech-Spending-Dashboard">SOURCE</a>
+    </td>
+  </tr>
+</table>
+
+## A little more
+
+- **Analysis & delivery:** requirements gathering, stakeholder alignment, BPMN/UML process modelling, project coordination and documentation.
+- **Research:** explainable machine learning for customer satisfaction; tabular model selection under temporal shift.
+- **Community:** Deputy Secretary of a 30+ member student leadership unit at UIT; recognized in the National Top 25 of STEAM for ALL 2026.
+- **Languages:** Vietnamese · English (IELTS 6.5) · Mandarin (HSK 3)
+
+<div align="center">
+  <br/>
+  <sub>Keep asking good questions. Make useful things. Leave a little room for wonder.</sub><br/>
+  <sub>☾ &nbsp;♡&nbsp; ∞ &nbsp;♡&nbsp; ☾</sub>
+</div>
