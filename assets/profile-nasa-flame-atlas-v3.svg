@@ -6,6 +6,8 @@
  <linearGradient id="iceblue" x2="1"><stop stop-color="#8FE3FF"/><stop offset=".55" stop-color="#4FA8FF"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
  <radialGradient id="core"><stop stop-color="#fff"/><stop offset=".06" stop-color="#8FE3FF"/><stop offset=".24" stop-color="#4FA8FF" stop-opacity=".95"/><stop offset=".55" stop-color="#4FA8FF" stop-opacity=".3"/><stop offset="1" stop-color="#4FA8FF" stop-opacity="0"/></radialGradient>
  <radialGradient id="aura"><stop stop-color="#4FA8FF" stop-opacity=".18"/><stop offset=".68" stop-color="#A78BFA" stop-opacity=".07"/><stop offset="1" stop-color="#05070E" stop-opacity="0"/></radialGradient>
+ <radialGradient id="emberBody" cx="50%" cy="54%" r="52%"><stop stop-color="#8FE3FF"/><stop offset=".56" stop-color="#6FC6FF"/><stop offset="1" stop-color="#4FA8FF"/></radialGradient>
+ <filter id="emberGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7.5" result="coloredBlur"/><feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#4FA8FF" stroke-opacity=".055" stroke-width="1"/></pattern>
 </defs>
@@ -48,7 +50,13 @@
  <text x="863" y="240" fill="#8FA3BF" font-size="10">MISSION ATMOSPHERE  ·  <tspan fill="#8FE3FF">34% O₂</tspan></text>
  <text x="863" y="327" fill="#8FA3BF" font-size="10">INTERACTIVE VECTOR MASCOT</text><text x="863" y="352" fill="#F8FAFC" font-family="'Chakra Petch',Arial,sans-serif" font-size="15" font-weight="700">Ember Telemetry Guide</text>
 </g>
-<circle cx="922" cy="451" r="57" fill="#4FA8FF" opacity=".15" filter="url(#blur)"/><circle cx="922" cy="451" r="36" fill="url(#iceblue)" filter="url(#glow)"/><circle cx="911" cy="447" r="3" fill="#05070E"/><circle cx="933" cy="447" r="3" fill="#05070E"/><path d="M912 462q10 6 20 0" fill="none" stroke="#05070E" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="922" cy="451" r="57" fill="#4FA8FF" opacity=".15" filter="url(#blur)"/>
+<g transform="translate(866 395) scale(.56)" role="img" aria-label="Ember mascot at 0g and 34% oxygen">
+ <path d="M100 36 C136 36 164 64 164 100 C164 136 136 164 100 164 C64 164 36 136 36 100 C36 64 64 36 100 36 Z" fill="url(#emberBody)" filter="url(#emberGlow)"/>
+ <line x1="70" y1="82" x2="88" y2="92" stroke="#05070E" stroke-width="3.2" stroke-linecap="round"/><line x1="112" y1="92" x2="130" y2="82" stroke="#05070E" stroke-width="3.2" stroke-linecap="round"/>
+ <circle cx="80" cy="98" r="9" fill="#05070E"/><circle cx="120" cy="98" r="9" fill="#05070E"/><circle cx="82" cy="96" r="3.2" fill="#FFFFFF"/><circle cx="122" cy="96" r="3.2" fill="#FFFFFF"/>
+ <rect x="90" y="111.5" width="20" height="5" rx="2.5" fill="#05070E"/>
+</g>
 <g font-family="'Plus Jakarta Sans',Arial,sans-serif" fill="#CBD5E1" font-size="10"><text x="969" y="412">At 0g, flames form a cool blue shell.</text><text x="969" y="431">NASA PSI records show where evidence</text><text x="969" y="450">ends and exploration conditions begin.</text><text x="969" y="469">Trace each condition to its source.</text></g>
 <rect x="969" y="489" width="185" height="29" rx="7" fill="#111A2A" stroke="#4FA8FF" stroke-opacity=".45"/><text x="982" y="508" fill="#8FE3FF" font-family="'JetBrains Mono',monospace" font-size="10">OPEN EVIDENCE MAP ↗</text>
 <rect x="10" y="10" width="1180" height="600" rx="15" fill="none" stroke="#8FE3FF" stroke-opacity=".12"/>
