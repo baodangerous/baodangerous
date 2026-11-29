@@ -25,26 +25,26 @@ I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 
     <td width="50%" valign="top">
       <a href="https://github.com/baodangerous/co-em"><img src="https://raw.githubusercontent.com/baodangerous/co-em/main/public/readme-hero.svg" alt="Cò Em project visual" width="100%" /></a><br/>
       <strong><a href="https://github.com/baodangerous/co-em">Cò Em · Vietnamese heritage, made interactive</a></strong><br/>
-      An interactive cultural fashion concept connecting traditional garments and ethnic communities through a digital experience.
+      An interactive cultural fashion experience exploring traditional Vietnamese garments, the communities behind them, and the stories carried through craft. It brings heritage research into an accessible digital space for discovery and connection.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/baodangerous/LPR-Ecommerce-Sharding"><img src="https://raw.githubusercontent.com/baodangerous/LPR-Ecommerce-Sharding/main/assets/architecture.svg" alt="Architecture diagram for the LPR proactive re-sharding project" width="100%" /></a><br/>
       <strong><a href="https://github.com/baodangerous/LPR-Ecommerce-Sharding">LPR · Proactive e-commerce re-sharding</a></strong><br/>
-      A data-driven approach to anticipate shard growth and reduce migration overhead. On 128,975 transactions, the project reports 56% fewer migrations and 21.7% higher throughput than its reactive baseline.
+      A data-driven strategy predicts shard growth and schedules proactive re-sharding to reduce migration overhead. Evaluated on 128,975 transactions, it reports 56% fewer migrations and 21.7% higher throughput than its reactive baseline.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <div align="center"><br/><br/><strong>NASA SPACE APPS CHALLENGE · FLAME ATLAS</strong><br/><br/></div>
-      <strong><a href="https://github.com/w4ngg/nasa-app-challenge">Flame Atlas · Microgravity combustion research explorer</a></strong><br/>
-      Explore NASA Physical Sciences Informatics combustion investigations by fuel, oxygen conditions, test environment and hardware, with each extracted condition linked back to its source data.<br/><br/>
+      <a href="https://flameatlas.percytony.com/"><img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-nasa-flame-atlas.svg?v=1" alt="Flame Atlas NASA PSI combustion science and 3D microgravity chamber visualization" width="100%" /></a><br/>
+      <strong><a href="https://flameatlas.percytony.com/">Flame Atlas · Microgravity combustion evidence explorer</a></strong><br/>
+      Explore NASA PSI combustion investigations through a 3D microgravity flame chamber, fuel comparisons, mission atmospheres, and evidence maps. Linked sources make it clear what has been tested—and where important data gaps remain.<br/><br/>
       <strong>React · TypeScript · Vite · FastAPI · NASA PSI</strong><br/>
-      <a href="https://github.com/w4ngg/nasa-app-challenge">EXPLORE THE PROJECT ↗</a>
+      <a href="https://flameatlas.percytony.com/">OPEN FLAME ATLAS ↗</a> · <a href="https://github.com/w4ngg/nasa-app-challenge">SOURCE CODE</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/baodangerous/momo-contest"><img src="https://raw.githubusercontent.com/baodangerous/momo-contest/main/docs/hero-banner.svg" alt="Tin Ting — AI order and payment sync" width="100%" /></a><br/>
       <strong><a href="https://github.com/baodangerous/momo-contest">Tin Ting · AI order & payment sync</a></strong><br/>
-      Turn Facebook group comments, photos and voice notes into organized orders. Tin Ting creates a VietQR for each order and matches incoming payments, while masking customer details in the browser.<br/><br/>
+      An AI-assisted workflow turns Facebook comments, photos, and voice notes into organized orders. It creates VietQR payment requests and matches incoming transfers, while masking customer details in the browser.<br/><br/>
       <strong>Next.js · TypeScript · Supabase · Groq</strong><br/>
       <a href="https://tin-ting.vercel.app">TRY THE DEMO ↗</a> · <a href="https://github.com/baodangerous/momo-contest">SOURCE CODE</a>
     </td>
