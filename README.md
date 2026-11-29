@@ -42,11 +42,11 @@ I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 
       <a href="https://github.com/w4ngg/nasa-app-challenge">EXPLORE THE PROJECT ↗</a>
     </td>
     <td width="50%" valign="top">
-      <div align="center"><br/><br/><strong>💜 TIN TING · AI ORDER & PAYMENT SYNC</strong><br/><br/></div>
-      <strong><a href="https://github.com/baodangerous/momo-contest">Tin Ting · From comments to matched payments</a></strong><br/>
-      An AI assistant for online sellers that turns customer comments into orders, creates VietQR payment requests and matches incoming payments.<br/><br/>
+      <a href="https://github.com/baodangerous/momo-contest"><img src="https://raw.githubusercontent.com/baodangerous/momo-contest/main/docs/hero-banner.svg" alt="Tin Ting — AI order and payment sync" width="100%" /></a><br/>
+      <strong><a href="https://github.com/baodangerous/momo-contest">Tin Ting · AI order & payment sync</a></strong><br/>
+      Turn Facebook group comments, photos and voice notes into organized orders. Tin Ting creates a VietQR for each order and matches incoming payments, while masking customer details in the browser.<br/><br/>
       <strong>Next.js · TypeScript · Supabase · Groq</strong><br/>
-      <a href="https://tin-ting.vercel.app">TRY THE DEMO ↗</a> · <a href="https://github.com/baodangerous/momo-contest">SOURCE</a>
+      <a href="https://tin-ting.vercel.app">TRY THE DEMO ↗</a> · <a href="https://github.com/baodangerous/momo-contest">SOURCE CODE</a>
     </td>
   </tr>
 </table>
