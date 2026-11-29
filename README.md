@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-hero-v10.svg?v=10" alt="Bao Dang Nguyen — Business analysis, data and thoughtful product delivery" width="100%" />
+  <img src="https://raw.githubusercontent.com/baodangerous/baodangerous/main/assets/profile-hero-v10.svg?v=10" alt="Le Bao Dang Nguyen — Business analysis, data and thoughtful product delivery" width="100%" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/baodangerous?tab=repositories">PROJECTS</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/nguyenlebaodang/">LINKEDIN</a> &nbsp;·&nbsp;
+  <a href="https://github.com/baodangerous?tab=repositories">PROJECTS</a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/nguyenlebaodang/">LINKEDIN</a> &nbsp;&nbsp;
   <a href="https://github.com/baodangerous">GITHUB</a>
 </div>
 
@@ -14,9 +14,9 @@
 
 I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 2027), interested in turning complex business needs and data into clear, useful solutions. I work across business analysis, process modelling, analytics and product delivery.
 
-**Currently exploring:** business analysis · data analytics · product operations  
-**Tools:** SQL · Python · PySpark · BPMN · UML · ERD · Odoo · Excel  
-**Certificates:** Google Data Analytics (2026) · Google Project Management (2025)
+**Currently exploring:** business analysis - data analytics - product operations  
+**Tools:** SQL, Python, PySpark, BPMN, UML, Odoo
+**Certificates:** Google Data Analytics (2026), Google Project Management (2025)
 
 ## Selected work
 
@@ -51,12 +51,7 @@ I’m a final-year **Information Systems student at UIT — VNU-HCM** (expected 
   </tr>
 </table>
 
-## A little more
-
-- **Analysis & delivery:** requirements gathering, stakeholder alignment, BPMN/UML process modelling, project coordination and documentation.
-- **Research:** explainable machine learning for customer satisfaction; tabular model selection under temporal shift.
-- **Community:** Deputy Secretary of a 30+ member student leadership unit at UIT; recognized in the National Top 25 of STEAM for ALL 2026.
-- **Languages:** Vietnamese · English (IELTS 6.5) · Mandarin (HSK 3)
+- **Languages:** Vietnamese, English, Mandarin
 
 <div align="center">
   <br/>
