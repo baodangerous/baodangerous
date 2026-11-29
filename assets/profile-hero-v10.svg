@@ -35,10 +35,10 @@
 <g class="float"><circle cx="1140" cy="93" r="22" fill="url(#planet2)"/><path d="M1117 92c14-7 30-9 46-5" fill="none" stroke="#A78BFA" stroke-opacity=".58" stroke-width="2"/></g>
 <g class="float"><circle cx="1132" cy="281" r="13" fill="url(#planet3)"/></g>
 <g class="float"><circle cx="915" cy="284" r="8" fill="#0B101D" stroke="#8FE3FF" stroke-opacity=".62"/><circle cx="912" cy="281" r="2" fill="#8FE3FF" opacity=".7"/></g>
-<text x="76" y="78" class="mono" fill="#8FA3BF" font-size="11" letter-spacing="2.1">INFORMATION SYSTEMS · UIT — VNU-HCM</text>
+<text x="76" y="78" class="mono" fill="#8FA3BF" font-size="11" letter-spacing="2.1">INFORMATION SYSTEMS, UIT — VNU-HCM</text>
 <text x="72" y="164" class="display" fill="url(#titleColor)" font-size="55" font-weight="700" letter-spacing=".5">NGUYEN LE BAO DANG</text>
-<text x="76" y="211" class="ui" fill="#F8FAFC" font-size="17" font-weight="500">Business analysis · UI/UX design · Thoughtful product delivery</text>
+<text x="76" y="211" class="ui" fill="#F8FAFC" font-size="17" font-weight="500">Business analysis - UI/UX design - Thoughtful product delivery</text>
 <text x="76" y="255" class="ui" fill="#CBD5E1" font-size="13">Making complex systems clearer, more useful, and more human-centered.</text>
 <path d="M76 291H276" stroke="url(#titleColor)" stroke-width="2.5" stroke-linecap="round" opacity=".82"/>
-<text x="76" y="319" class="mono" fill="#8FA3BF" font-size="9" letter-spacing="1.4">CURIOUS BY NATURE · BUILT WITH CARE</text>
+<text x="76" y="319" class="mono" fill="#8FA3BF" font-size="9" letter-spacing="1.4">CURIOUS BY NATURE - BUILT WITH CARE</text>
 </svg>
